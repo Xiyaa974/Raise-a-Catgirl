@@ -1,6 +1,6 @@
 # Raise a Catgirl - standalone build
 
-Standalone build of the Raise a Catgirl menu (v0.20.6, 746,294 bytes), packaged with the vendored Otterhook UI. No key, HWID check, or loader session required. Everything runs from a single Luau file.
+Standalone build of the Raise a Catgirl menu (v0.20.6, 746,294 bytes), packaged with the vendored Otterhook UI.
 
 **Status:** v0.20.6, validated live in Raise a Catgirl.
 
@@ -27,6 +27,5 @@ Run inside Raise a Catgirl in your executor.
 - No key system, no HWID check, no loader session, no cloud configs. Configs stay local in the executor workspace and are never uploaded. The only external HTTP request fetches Roblox's public server list for Server Hop.
 - Personal config files (for example `xiya.json` in the `catgirl/` folder) are not part of this repository.
 - Credit: Xiya974 on Discord; Otterhook UI authors.
-- Use only on accounts/places you are authorised to test.
 
 SHA-256: `993E20BB019B26F0A67F854B4860556EC311B6650F2EC01F72CE08A8E652307C`
